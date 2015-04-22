@@ -6,14 +6,17 @@ On our road trip to summer school we will stop at these places in the order that
     - Implement Minimap by May 15!
 
 2. Action Objects
-    -Create a concise format for communicating actions to server
-    -Undo stack
+    - Create a concise format for communicating actions to server
+    - Undo stack
 
 3. Network Diagrams 
-    -See the beautiful abstraction of your model
-    -Enable graphical representations of nodes by interacting with them
+    - See the beautiful abstraction of your model
+    - Enable graphical representations of nodes by interacting with them
 
-
+4. Graphical overhaul
+    - Icons, lines, arrowheads
+    - Text rescale (or not)
+    - Zoom effect (choose one)
 
 4. Source code Editor
 
