@@ -13,9 +13,10 @@ On our road trip to summer school we will stop at these places in the order that
     - Enable graphical representations of nodes by interacting with them
 
 4. Graphical overhaul
-    - Icons, lines, arrowheads
-    - Text rescale (or not)
-    - Zoom effect (choose one)
+    - Standardize text size and font
+    - Nodes: squares
+    - Networks: rounded rectangles (changing percent)
+    - ensembles: six circle
 
 4. Source code Editor
 
