@@ -3,7 +3,6 @@ On our road trip to summer school we will stop at these places in the order that
 1. Panning and zooming with a minimap 
     - (Keep html layout, use svg layout)
     - Implement Panning and zooming April 1!
-    - Implement Minimap by May 15!
 
 2. Action Objects
     - Create a concise format for communicating actions to server
