@@ -73,6 +73,7 @@ Tasks:
 - [ ] Better value plot colors, and other color stuff (Eric)
 
 Where to start:
+- [NetGraphItem](https://github.com/nengo/nengo_viz/blob/master/nengo_viz/static/viz_netgraph_item.js#L63)
 - [How it looked in Nengo 1.4](https://www.youtube.com/watch?v=UNBP3hMcFb8)
 - [The Java code that draws the Nengo 1.4 icons](https://github.com/nengo/nengo_1.4/tree/master/simulator-ui/src/java/main/ca/nengo/ui/models/icons)
 - [nengo_gui version](https://github.com/nengo/nengo_gui/blob/master/nengo_gui/templates/index.html#L49)
