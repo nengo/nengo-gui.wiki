@@ -3,7 +3,7 @@ On our road trip to summer school we will stop at these places in the order that
 Panning and zooming
 -------------------
 
-Team: Chris C
+Team: Chris C, Xuan
 
 Tasks:
 - [ ] Consolidate representations of netgraph and component panning and zooming
@@ -39,7 +39,7 @@ Where to start:
 Add more graph types
 --------------------
 
-Team: Jan, Peter, Eric, Terry
+Team: Jan, Peter, Eric, Terry, Xuan
 
 Tasks:
 - [ ] Clean up server-side plot generation
@@ -61,7 +61,7 @@ Where to start:
 Graphical overhaul
 ------------------
 
-Team: Chris E., Jan
+Team: Chris E., Jan, Xuan
 
 Tasks:
 - [ ] Standardize text size and font
@@ -77,7 +77,7 @@ Where to start:
 Source code Editor
 ------------------
 
-Team: Chris E., Eric
+Team: Chris E., Eric, Xuan
 
 Tasks:
 - [ ] Implement source code editor, like in `nengo_gui`
@@ -90,7 +90,7 @@ Where to start:
 Cross-browser testing
 ---------------------
 
-Team: Jan, Peter, Sue
+Team: Jan, Peter, Sue, Xuan
 
 Tasks:
 - [ ] Safari for macs
