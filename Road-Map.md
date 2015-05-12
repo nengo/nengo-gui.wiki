@@ -11,6 +11,15 @@ On our road trip to summer school we will stop at these places in the order that
 3. Top toolbar
     - Control buttons
 
+4. Add more graph types
+    - 3D plot
+    - Sparkle plot
+    - HTML plot
+    - Cleanup server-side plot generation
+    - Semantic pointer time plot
+    - Voltage plot
+    - Voltage grid
+
 4. Graphical overhaul
     - Standardize text size and font
     - Nodes: squares
