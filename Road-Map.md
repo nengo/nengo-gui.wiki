@@ -23,7 +23,8 @@ Tasks:
 - [ ] Implement undo stack
 
 Where to start:
-- ?
+- [NetGraph server-side](https://github.com/nengo/nengo_viz/blob/master/nengo_viz/components/netgraph.py#L73)
+- [NetGraph client-side](https://github.com/nengo/nengo_viz/blob/master/nengo_viz/static/viz_netgraph_item.js#L124)
 
 Top toolbar
 -----------
@@ -35,6 +36,7 @@ Tasks:
 
 Where to start:
 - [How it worked in Nengo 1.4](https://www.youtube.com/watch?v=UNBP3hMcFb8)
+- [nengo_gui menu bar](https://github.com/nengo/nengo_gui/blob/master/nengo_gui/static/js/menu.js)
 
 Add more graph types
 --------------------
@@ -73,6 +75,7 @@ Tasks:
 Where to start:
 - [How it looked in Nengo 1.4](https://www.youtube.com/watch?v=UNBP3hMcFb8)
 - [The Java code that draws the Nengo 1.4 icons](https://github.com/nengo/nengo_1.4/tree/master/simulator-ui/src/java/main/ca/nengo/ui/models/icons)
+- [nengo_gui version](https://github.com/nengo/nengo_gui/blob/master/nengo_gui/templates/index.html#L49)
 
 Source code Editor
 ------------------
