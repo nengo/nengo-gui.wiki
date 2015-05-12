@@ -39,7 +39,7 @@ Where to start:
 Add more graph types
 --------------------
 
-Team: Jan, Peter, Eric, Terry, Xuan
+Team: Jan, Peter, Eric, Terry, Xuan, Brent
 
 Tasks:
 - [ ] Clean up server-side plot generation
