@@ -1,43 +1,150 @@
 On our road trip to summer school we will stop at these places in the order that they are listed:
 
-1. Panning and zooming
-    - Consolidate representations of netgraph and component panning and zooming
-    - Testing on different platforms (macs, tablets)
+Panning and zooming
+-------------------
 
-2. Action Objects
-    - Create a concise format for communicating actions to server
-    - Undo stack
+Team: Chris C
 
-3. Top toolbar
-    - Control buttons
+Tasks:
+- [ ] Consolidate representations of netgraph and component panning and zooming
+- [ ] Testing on different platforms (macs, tablets)
 
-4. Add more graph types
-    - 3D plot
-    - Sparkle plot
-    - HTML plot
-    - Cleanup server-side plot generation
-    - Semantic pointer time plot
-    - Voltage plot
-    - Voltage grid
+Where to start:
+- [Component](https://github.com/nengo/nengo_viz/blob/master/nengo_viz/static/viz.js#L31)
+- [NetGraph](https://github.com/nengo/nengo_viz/blob/master/nengo_viz/static/viz_netgraph.js#L9)
 
-4. Graphical overhaul
-    - Standardize text size and font
-    - Nodes: squares
-    - Networks: rounded rectangles (changing percent)
-    - Ensembles: six circle
+Action Objects
+--------------
 
-4. Source code Editor
+Team: Brent, Sue, Chris C., Terry
 
-5. Cross-browser testing
-    - Safari for macs
-    - Auto-tests (selenium)
+Tasks:
+- [ ] Create a concise format for communicating actions to server
+- [ ] Implement undo stack
 
-0. Info window for ensembles (tuning curve)
+Where to start:
+- ?
 
-5. Multiple Views (if fuel permits)
+Top toolbar
+-----------
 
-6. Drag and drop components (if fuel permits)
+Team: Chris C.
 
-7. Minimap (fuel permitting)
+Tasks:
+- [ ] Implement a toolbar (or hidden list that is shown with a gear or other icon)
 
-Make sure to stop and munch on low hanging fruits along the way!
+Where to start:
+- [How it worked in Nengo 1.4](https://www.youtube.com/watch?v=UNBP3hMcFb8)
+
+Add more graph types
+--------------------
+
+Team: Jan, Peter, Eric, Terry
+
+Tasks:
+- [ ] Clean up server-side plot generation
+- [ ] Implement 3D plot
+- [ ] Implement sparkle plot
+- [ ] Implement and show example of HTML plot
+- [ ] Implement semantic pointer time plot
+- [ ] Implement voltage plot
+- [ ] Implement voltage grid
+
+Where to start:
+- On the Python side:
+  - [Underlying Component object](https://github.com/nengo/nengo_viz/blob/master/nengo_viz/components/component.py)
+  - [Example component (value)](https://github.com/nengo/nengo_viz/blob/master/nengo_viz/components/value.py)
+- On Javascript side:
+  - [Underlying Component object](https://github.com/nengo/nengo_viz/blob/master/nengo_viz/static/viz.js#L31)
+  - [Example component (value)](https://github.com/nengo/nengo_viz/blob/master/nengo_viz/static/viz_value.js)
+
+Graphical overhaul
+------------------
+
+Team: Chris E., Jan
+
+Tasks:
+- [ ] Standardize text size and font
+- [ ] Nodes: squares
+- [ ] Networks: rounded rectangles (radius should be percent-based so resizing changes rounding)
+- [ ] Ensembles: six circle
+- [ ] Better value plot colors, and other color stuff (Eric)
+
+Where to start:
+- [How it looked in Nengo 1.4](https://www.youtube.com/watch?v=UNBP3hMcFb8)
+- [The Java code that draws the Nengo 1.4 icons](https://github.com/nengo/nengo_1.4/tree/master/simulator-ui/src/java/main/ca/nengo/ui/models/icons)
+
+Source code Editor
+------------------
+
+Team: Chris E., Eric
+
+Tasks:
+- [ ] Implement source code editor, like in `nengo_gui`
+- [ ] Retire `nengo_gui` project
+
+Where to start:
+- [nengo_gui](https://github.com/nengo/nengo_gui)
+- [Ace code editor, which nengo_gui uses](http://ace.c9.io/#nav=about)
+
+Cross-browser testing
+---------------------
+
+Team: Jan, Peter, Sue
+
+Tasks:
+- [ ] Safari for macs
+- [ ] Automate testing
+
+Where to start:
+- [Selenium cross-platform web browser testing](http://www.seleniumhq.org/)
+- [Selenium in Python example](http://selenium-python.readthedocs.org/en/latest/getting-started.html)
+- [Presentation about perceptual diffs](https://www.youtube.com/watch?v=1wHr-O6gEfc)
+- [Depicted perceptual diff tool](https://github.com/bslatkin/dpxdt)
+- [Using Depicted and Selenium together (in Python)](https://github.com/bslatkin/dpxdt/blob/master/dpxdt/tools/diff_my_images.py)
+
+Info windows
+------------
+
+Team: Brent, Trevor
+
+Tasks:
+- [ ] Implement info window for ensembles (should have tuning curve in there somewhere)
+
+Where to start:
+- [How it looked in Nengo 1.4](https://youtu.be/J3qggC8t1UY?t=169) (note: we don't want to recreate this, I don't think)
+
+Minimap
+-------
+
+Team: N/A (fuel permitting)
+
+Tasks:
+- [ ] Implement a minimap for navigating `nengo_viz` canvas
+
+Where to start:
+- https://github.com/nengo/nengo_viz/issues/65
+- https://github.com/nengo/nengo_viz/issues/69
+
+Multiple Views
+--------------
+
+Team: N/A (fuel permitting)
+
+Tasks:
+- [ ] Have multiple views on one model
+
+Where to start:
+- [How `nengo_viz` handles incoming requests](https://github.com/nengo/nengo_viz/blob/master/nengo_viz/server.py#L25)
+
+Drag and drop components
+------------------------
+
+Team: N/A (fuel permitting)
+
+Tasks:
+- [ ] Implement a palette for droppable items
+- [ ] Make Ensemble a droppable item
+
+Where to start:
+- [How it looked in Nengo 1.4](https://www.youtube.com/watch?v=UNBP3hMcFb8)
