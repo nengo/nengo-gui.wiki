@@ -30,7 +30,9 @@ On our road trip to summer school we will stop at these places in the order that
 
 5. Cross-browser testing
     - Safari for macs
-    - Auto-tests (sell
+    - Auto-tests (selenium)
+
+0. Info window for ensembles (tuning curve)
 
 5. Multiple Views (if fuel permits)
 
