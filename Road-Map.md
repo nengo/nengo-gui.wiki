@@ -29,7 +29,7 @@ Where to start:
 Top toolbar
 -----------
 
-Team: Chris C.
+Team: Chris C., Travis
 
 Tasks:
 - [ ] Implement a toolbar (or hidden list that is shown with a gear or other icon)
@@ -63,7 +63,7 @@ Where to start:
 Graphical overhaul
 ------------------
 
-Team: Chris E., Jan, Xuan
+Team: Chris E., Jan, Xuan, Travis
 
 Tasks:
 - [ ] Standardize text size and font
@@ -121,7 +121,7 @@ Where to start:
 Minimap
 -------
 
-Team: N/A (fuel permitting)
+Team: Travis
 
 Tasks:
 - [ ] Implement a minimap for navigating `nengo_viz` canvas
