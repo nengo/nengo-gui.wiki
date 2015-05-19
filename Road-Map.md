@@ -118,6 +118,14 @@ Tasks:
 Where to start:
 - [How it looked in Nengo 1.4](https://youtu.be/J3qggC8t1UY?t=169) (note: we don't want to recreate this, I don't think)
 
+Server-side names/parents optimization
+--------------------------------------
+
+Tasks:
+- [ ] Merge the namefinder.py and the layout.find_parent() systems
+- [ ] Optimize the resulting on-demand breadth-first search system 
+
+
 Minimap
 -------
 
