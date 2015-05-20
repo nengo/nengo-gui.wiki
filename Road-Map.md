@@ -46,10 +46,10 @@ Team: Jan, Peter, Eric, Terry, Xuan, Brent
 Tasks:
 - [ ] Clean up server-side plot generation
 - [ ] Implement 3D plot
-- [ ] Implement sparkle plot
+- [x] Implement sparkle plot
 - [ ] Implement and show example of HTML plot
 - [ ] Implement semantic pointer time plot
-- [ ] Implement voltage plot
+- [x] Implement voltage plot
 - [ ] Implement voltage grid
 
 Where to start:
